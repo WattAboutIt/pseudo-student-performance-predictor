@@ -1,4 +1,4 @@
-# Pseudo Student Performance Predictor
+# Student Performance Predictor
 
 A machine learning application that predicts student performance based on study habits and other factors. Built with gradient descent, saved with joblib, and exposed via a FastAPI web UI.
 
